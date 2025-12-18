@@ -1,60 +1,110 @@
-# Yeşil Gelecek Platformu
+<div align="center">
 
-## 🌱 Proje Tanımı
+![Yeşil Gelecek Banner](assets/yesil_gelecek_banner.png)
 
-Yeşil Gelecek Platformu, kendi alanında istihdam edilemeyen üniversite mezunlarını modern tarım sektörüne kazandırmayı hedefleyen bir eğitim ve girişimcilik platformudur. Bu platform aracılığıyla gençler, hem tarımı meslek olarak benimseyebilecek hem de sürdürülebilir kalkınmaya katkı sağlayabilecek bilgi ve becerilerle donatılacaklardır.
+# � Yesil Gelecek Platformu
 
-## 🎯 Amaç
+### *Tarımın Geleceğini, Teknolojiyle Yeniden Tasarlıyoruz*
 
-* Tarım sektöründeki yaşlanan nüfusu gençleştirmek
-* Üniversite mezunlarının iş gücüne entegrasyonunu sağlamak
-* Tarımda dijitalleşme ve sürdürülebilirliği yaygınlaştırmak
-* Yeni nesil tarım girişimcileri yetiştirmek
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![Node.js](https://img.shields.io/badge/Node.js-v18+-339933?logo=node.js)](https://nodejs.org)
+[![MongoDB](https://img.shields.io/badge/MongoDB-4.0+-47A248?logo=mongodb)](https://www.mongodb.com)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 
-## 🚀 Hedef Kitle
-
-* İşsiz veya alanında çalışmayan üniversite mezunları
-* Tarım ve kırsal kalkınmaya ilgi duyan gençler
-* Girişimcilik hayali olan bireyler
-
-## 🛠️ Platformun Bileşenleri
-
-1. **Eğitim Modülleri**
-
-   * Online sertifikalı eğitimler
-   * Tarım teknolojileri, girişimcilik, iklim dostu üretim
-2. **Tarım Kampları**
-
-   * Üniversite iş birlikleriyle uygulamalı eğitim
-   * Akıllı tarım araçlarının tanıtımı ve kullanımı
-3. **Mentorluk ve Danışmanlık**
-
-   * Sektör profesyonellerinden bire bir destek
-4. **Girişimcilik Destekleri**
-
-   * KOSGEB, Tarım Bakanlığı ve AB fonları ile hibe ve kredi desteği
-   * Kooperatifleşme ve ortak üretim modeli desteği
-
-## 🔗 Stratejik Ortaklıklar
-
-* Tarım ve Orman Bakanlığı
-* Üniversiteler ve tarım meslek yüksekokulları
-* Girişimcilik vakıfları ve STK’lar
-* Özel sektör tarım teknoloji firmaları
-
-## 📈 Beklenen Sonuçlar
-
-* Genç işsizliğin azaltılması
-* Tarımda yenilikçi iş modellerinin artması
-* Kırsalda ekonomik kalkınmanın hızlanması
-* Tarımsal üretimde verim ve kalite artışı
-
-## 📍 İlk Aşama Hedefler
-
-* MVP (Minimum Viable Product) bir e-öğrenme sistemi kurmak
-* 1000 genç mezuna ulaşmak ve ilk mezun grubunu oluşturmak
-* Pilot tarım kampını başlatmak
+</div>
 
 ---
 
-> Gelecek yeşil olacaksa, o geleceği birlikte büyütelim!
+> "Gelecek yeşil olacaksa, o geleceği birlikte büyütelim!"
+
+**Yeşil Gelecek Platformu**, üniversite mezunlarını modern tarım teknolojileriyle buluşturan, sürdürülebilir bir gelecek için köprü kuran yeni nesil bir eğitim ve girişimcilik ekosistemidir.
+
+---
+
+## ✨ Neden Yeşil Gelecek?
+
+| 🌱 **Canlı Ekosistem** | 🧠 **Yapay Zeka Destekli** | 📡 **IoT Entegrasyonu** |
+| :--- | :--- | :--- |
+| Genç yetenekler için modern tarım kariyeri. | **AgriVision-X4** ile anlık bitki hastalık tespiti. | Gerçek zamanlı sensör verileriyle akıllı sulama. |
+
+## 🛠️ Vizyoner Teknoloji
+
+Platformumuz, sadece bugünü değil geleceğin tarımını inşa etmek için en ileri teknolojileri kullanır:
+
+*   **🤖 AI Diagnostik Servisi**: Görüntü işleme ile mahsul hastalıklarını saniyeler içinde tespit eder (`/api/ai/diagnose`).
+*   **🌐 IoT Sensör Ağı**: Tarladan buluta canlı veri akışı simülasyonu (`/api/iot/sensors`).
+*   **🐳 Bulut-Yerli (Cloud-Native)**: `%100 Docker` uyumluluğu ile her yerde çalışır.
+
+## �️ Teknik Mimari
+
+Proje, endüstri standardı **MVC (Model-View-Controller)** mimarisi ile **Node.js** üzerinde geliştirilmiştir.
+
+```mermaid
+graph TD
+    A[Public Assets] --> B[Express Server]
+    B --> C{Routes}
+    C --> D[Controllers]
+    D --> E[Mongoose Models]
+    E --> F[(MongoDB Database)]
+    D --> G[Views/Response]
+```
+
+### 📂 Proje Yapısı
+
+```bash
+/
+├── 📁 src/               # Backend Core
+│   ├── ⚙️ config/        # Konfigürasyon
+│   ├── 🛡️ middleware/    # Güvenlik & Validasyon
+│   ├── 📦 models/        # Veri Modelleri (User, Course...)
+│   ├── 🛣️ routes/        # API Uç Noktaları
+│   └── 🚀 index.js       # Sunucu Başlatıcı
+├── 📁 public/            # Frontend Assets (HTML/CSS/JS)
+└── 📄 .env               # Hassas Veriler
+```
+
+## 🚀 Hızlı Başlangıç
+
+Projeyi yerel ortamınızda çalıştırmak için aşağıdaki adımları izleyin:
+
+1.  **Repoyu Klonlayın**
+    ```bash
+    git clone https://github.com/bahattinyunuscetin/YesilGelecek.git
+    cd YesilGelecek
+    ```
+
+2.  **Bağımlılıkları Yükleyin**
+    ```bash
+    npm install
+    ```
+
+3.  **Çevresel Değişkenleri Ayarlayın**
+    `.env` dosyasını oluşturun:
+    ```env
+    MONGODB_URI=mongodb://localhost:27017/yesilgelecek
+    JWT_SECRET=gizli_anahtariniz
+    PORT=5000
+    ```
+
+4.  **Başlatın**
+    ```bash
+    npm start
+    ```
+
+## 🤝 Katkıda Bulunma
+
+Bu proje açık kaynaklıdır ve her türlü katkıya açıktır. Pull Request göndermekten çekinmeyin!
+
+1.  Forklayın
+2.  Feature branch oluşturun (`git checkout -b feature/AmazingFeature`)
+3.  Commit atın (`git commit -m 'Add some AmazingFeature'`)
+4.  Pushlayın (`git push origin feature/AmazingFeature`)
+5.  Pull Request açın
+
+---
+
+<div align="center">
+
+**[Bahattin Yunus Çetin](https://github.com/bahattinyunuscetin)** tarafından ❤️ ile geliştirildi.
+
+</div>
