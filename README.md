@@ -108,3 +108,7 @@ Bu proje açık kaynaklıdır ve her türlü katkıya açıktır. Pull Request g
 **[Bahattin Yunus Çetin](https://github.com/bahattinyunuscetin)** tarafından ❤️ ile geliştirildi.
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
