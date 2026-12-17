@@ -2,7 +2,7 @@
 
 ![Yeşil Gelecek Banner](assets/yesil_gelecek_banner.png)
 
-# � Yesil Gelecek Platformu
+# • Yesil Gelecek Platformu
 
 ### *Tarımın Geleceğini, Teknolojiyle Yeniden Tasarlıyoruz*
 
@@ -35,7 +35,7 @@ Platformumuz, sadece bugünü değil geleceğin tarımını inşa etmek için en
 *   **🌐 IoT Sensör Ağı**: Tarladan buluta canlı veri akışı simülasyonu (`/api/iot/sensors`).
 *   **🐳 Bulut-Yerli (Cloud-Native)**: `%100 Docker` uyumluluğu ile her yerde çalışır.
 
-## �️ Teknik Mimari
+## •️ Teknik Mimari
 
 Proje, endüstri standardı **MVC (Model-View-Controller)** mimarisi ile **Node.js** üzerinde geliştirilmiştir.
 
